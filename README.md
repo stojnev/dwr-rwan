@@ -2,11 +2,9 @@
 
 "rŵan" (Welsh for "now") is a turntable speed meter in the shape of a record weight. It tells you how fast your platter really turns, with nothing more than placing it on the record.
 
-Its primary premise is to measure absolute speed to a precision beyond any strobe disc, without calibration, and without touching the turntable in any way.
+Its primary premise is to measure absolute speed to a precision beyond any strobe disc, without calibration, and without modifying the turntable in any way.
 
 It needs no Hall sensor, no magnet, no marker and no strobe. It does not need to know anything about the deck it sits on. It measures mean speed to ±0.0015 % in one minute, follows the live speed revolution by revolution, and reports wow and flutter alongside.
-
-What it does is time the platter's own rotation against a quartz crystal, using the one imperfection every turntable has: no platter is perfectly level.
 
 # Concept
 
@@ -40,7 +38,7 @@ Dependencies are within ```tools/requirements.txt```, and ```setup.sh``` creates
 
 ## Workings
 
-**Rotation rate.** The gyroscope gives the rotation rate from all three axes, so it does not matter how the board is tilted on the platter. Every sample is timestamped by the crystal rather than the sensor's own clock.
+**Rotation Rate.** The gyroscope gives the rotation rate from all three axes, so it does not matter how the board is tilted on the platter. Every sample is timestamped by the crystal rather than the sensor's own clock.
 
 **Gravity.** On a platter tilted by a fraction of a degree, gravity rotates once per revolution in the sensor's X and Y axes. Its phase, timed by the crystal, is an absolute angle. The gyroscope's scale and offset show up as a slow drift of that phase, and are removed. No per unit calibration is needed, and it should work on any deck.
 
