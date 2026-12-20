@@ -18,9 +18,9 @@ The XIAO, the ring, the battery and the charge input each plug in with a JST-PH 
 
 ## Placement
 
-- **XIAO and ring centred** on the board. The IMU sits 4.8 mm off-axis. The per-revolution mean removal cancels the constant offset this adds.
-- **Ring outline** is on the silkscreen (Ø31.75 / Ø44.45 mm). It has gaps where the support slots cut through. You can turn the ring on its supports until they land between its solder pads.
-- **Antenna end** (270°): no copper pour, tracks or vias. The 255° M3 hole is about 17 mm from the antenna. An unplated hole is fine there, but a metal screw slightly detunes it. If the BLE range looks short, try a nylon screw.
+- **XIAO and ring centred** on the board. The IMU sits 4.8 mm off-axis. The per-revolution mean removal cancels the constant offset this adds;
+- **Ring outline** is on the silkscreen (Ø31.75 / Ø44.45 mm). It has gaps where the support slots cut through. You can turn the ring on its supports until they land between its solder pads;
+- **Antenna end** (270°): no copper pour, tracks or vias. The 255° M3 hole is about 17 mm from the antenna. An unplated hole is fine there, but a metal screw slightly detunes it. If the BLE range looks short, try a nylon screw;
 - **The board is one piece.** Its two halves join through the centre under the XIAO, where it is about 29 mm wide. VBAT runs under the XIAO's USB end on the bottom layer, and along the top edge of J1 from Q3 to Q1. The SW1 gate line (PWR_G) runs between the socket pins on the top layer.
 
 ## Connectors (JST-PH 2.0mm)
@@ -32,7 +32,11 @@ The XIAO, the ring, the battery and the charge input each plug in with a JST-PH 
 | J6 | XIAO BAT | + (to XIAO BAT+) | − (to XIAO BAT−) | | About 205°, under the ring; the plug points towards 270° (9 o'clock) |
 | J3 | RING | DIN | GND | VCC | About 60°, above the USB-C; the plug points to the board edge (90° direction) |
 
-All three 2-pin sockets look the same. Pin 1 is the square pad, and "+" is printed next to it on each one. **Plugging the CHARGE pigtail into BATTERY or XIAO BAT puts 5 V on the LiPo line**, so check the label every time. **LiPo polarity:** check that the battery's red wire lands on BT1's "+" pin.
+All three 2-pin sockets look the same. Pin 1 is the square pad, and "+" is printed next to it on each one.
+
+**Plugging the CHARGE pigtail into BATTERY or XIAO BAT puts 5 V on the LiPo line**, so check the label every time. 
+
+**LiPo polarity:** check that the battery's red wire lands on BT1's "+" pin.
 
 ## Pin Assignments
 
@@ -53,20 +57,20 @@ All three 2-pin sockets look the same. Pin 1 is the square pad, and "+" is print
 
 `USB-C pigtail → J7 CHARGE → D1 (or link) → XIAO 5V pin → XIAO charger → XIAO BAT → J6 → VBAT`
 
-- **Charging needs SW1 on**, because Q3 then connects the battery. With SW1 off, Q3's internal diode still lets the XIAO's charger top the battery up slowly to about 3.5 V, but it does not charge it fully. The battery never powers anything while SW1 is off.
-- **Keep D1 fitted** if the pigtail and the XIAO's own USB-C may ever be plugged in at the same time. Without it, the two 5 V sources are tied directly together.
-- **The pigtail:** a 2-wire USB-C pigtail only gets 5 V from a USB-C-to-C charger if it has the 5.1 kΩ CC resistors built in. Otherwise it only works with a USB-A-to-C cable.
-- **Ring switch:** Q1 AO3401A (P-MOSFET, high side, SOT-23) with an R1 100k gate pull-up. Q2 2N7002 (SOT-23) pulls Q1's gate low when D0 is HIGH. R3 100k holds D0 low during boot and sleep. C1 220 µF sits just below the USB-C, at 107°, r = 26.5 mm.
+- **Charging needs SW1 on**, because Q3 then connects the battery. With SW1 off, Q3's internal diode still lets the XIAO's charger top the battery up slowly to about 3.5 V, but it does not charge it fully. The battery never powers anything while SW1 is off;
+- **Keep D1 fitted** if the pigtail and the XIAO's own USB-C may ever be plugged in at the same time. Without it, the two 5 V sources are tied directly together;
+- **The pigtail:** a 2-wire USB-C pigtail only gets 5 V from a USB-C-to-C charger if it has the 5.1 kΩ CC resistors built in. Otherwise it only works with a USB-A-to-C cable;
+- **Ring switch:** Q1 AO3401A (P-MOSFET, high side, SOT-23) with an R1 100k gate pull-up. Q2 2N7002 (SOT-23) pulls Q1's gate low when D0 is HIGH. R3 100k holds D0 low during boot and sleep. C1 220 µF sits just below the USB-C, at 107°, r = 26.5 mm;
 - **Main power switch:** Q3 AO3401A (P-MOSFET, SOT-23) between BATTERY + and VBAT, with an R4 100k gate pull-up. SW1 ON pulls the gate to GND.
 
 ## Check
 
-1. **Print the top view 1:1.** Check the XIAO and socket strips, the ring, the support slots against your supports, and the M3 holes against your enclosure.
+1. **Print the top view 1:1.** Check the XIAO and socket strips, the ring, the support slots against your supports, and the M3 holes against your enclosure;
 2. **Plugs:**
-- Each plug sticks out about 5 mm from its socket.
-- BATTERY and CHARGE land over their wire slots.
-- J3's plug points to the edge just above the USB-C.
-- J6's lead has to loop back up to the XIAO's underside pads.
+- Each plug sticks out about 5 mm from its socket;
+- BATTERY and CHARGE land over their wire slots;
+- J3's plug points to the edge just above the USB-C;
+- J6's lead has to loop back up to the XIAO's underside pads;
 3. **Slide switch:** Adafruit 805 (2.54 mm pitch). Check with a meter which lever position joins the middle pin to the pin at the "ON" end; that position is ON. If it is the other way round, it only changes which end means ON. It sits at 210° and slides along the circumference; ON is the end nearer the CHARGE socket.
 
 No hardware test has been done; this is a draft for review.
