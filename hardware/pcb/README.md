@@ -1,4 +1,4 @@
-# rŵan carrier PCB, v0.5.6
+# rŵan carrier PCB, v0.5.8
 
 A round Ø62 mm, 2-layer, 1.6 mm FR4 board. The Seeed XIAO nRF52840 Sense plugs into two socket strips in the centre. The Adafruit 16-LED NeoPixel ring sits above it on supports, with at least 8 mm between the board and the underside of the ring.
 
