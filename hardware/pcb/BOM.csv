@@ -5,15 +5,15 @@ J6,1,JST-PH 2-pin side entry (S2B-PH-K),THT,To the XIAO BAT+/BAT- lead; marked X
 J3,1,JST-PH 3-pin side entry (S3B-PH-K),THT,To the LED ring lead: 1 DIN / 2 GND / 3 VCC
 J7,1,JST-PH 2-pin side entry (S2B-PH-K),THT,CHARGE: from a USB-C power pigtail (1 +5 V / 2 GND); marked CHARGE
 D1,1,1N5817 Schottky,DO-41 axial (7.62 mm pitch),Optional; blocks back-feed between CHARGE and the XIAO USB-C. Or fit a wire link
-SW1,1,Adafruit 805 SPDT slide switch 0.1" (The Pi Hut breadboard-friendly SPDT),3 x 1.0 mm holes,Main power switch; signal only (switches Q3's gate); middle pin = common
+SW1,1,Adafruit 805 SPDT slide switch 0.1" (The Pi Hut breadboard-friendly SPDT),3 x 1.0 mm holes,Main power switch; signal only (switches Q3's gate: ON = GND, OFF = battery + via R6); middle pin = common
 Q1 Q3,2,AO3401A P-MOSFET,SOT-23 (SMD; with Q2 the only SMD parts),Q1 = ring high-side switch; Q3 = main power switch in battery +
 Q2,1,2N7002 N-MOSFET,SOT-23,Gate driver for Q1
 R1 R3,2,100k 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),Q1 gate pull-up / RING_EN pull-down
 R4,1,1M 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),Q3 gate pull-up (1M keeps the standby drain at about 4 uA)
-R5,1,10k 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),Q1 soft start (with C2)
+R5 R6,2,10k 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),R5 = Q1 soft start (with C2); R6 = SW1 OFF clamp for Q3's gate
 R2,1,330R 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),NeoPixel data
 C1,1,220uF 6.3-10V electrolytic,Radial 6.3 mm dia / 2.5 mm pitch,Ring bulk cap; pick a low one (<=7 mm) to stay under the ring
-C2,1,1uF ceramic X7R 25-50V,Radial 2.5 mm pitch (C_Rect 4.0 x 2.5 mm),Q1 soft start (gate to source); limits C1 inrush
+C2,1,2.2uF ceramic X7R 25-50V (e.g. KEMET C320C225K3R5TA),Radial 2.5 mm pitch (body up to about 5 x 3.2 mm),Q1 soft start (gate to source); limits C1 inrush to about 0.65 A
 -,2,JST-PH 2-pin lead (pre-crimped),,One for the XIAO BAT pads and one for the USB-C pigtail (the battery already has one)
 -,1,USB-C power pigtail (2-wire),,Ideally with built-in 5.1k CC resistors (works with C-to-C chargers)
 -,1,JST-PH 3-pin lead (pre-crimped),,For the LED ring
