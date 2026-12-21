@@ -1,4 +1,4 @@
-# rŵan carrier PCB, v0.5.11
+# rŵan carrier PCB, v0.5.12
 
 A round Ø62 mm, 2-layer, 1.6 mm FR4 board. The Seeed XIAO nRF52840 Sense plugs into two socket strips in the centre. The Adafruit 16-LED NeoPixel ring sits above it on supports, with at least 8 mm between the board and the underside of the ring.
 
@@ -32,7 +32,7 @@ The XIAO, the ring, the battery and the charge input each plug in with a JST-PH 
 | J6 | XIAO BAT | + (to XIAO BAT+) | − (to XIAO BAT−) | | About 205°, under the ring; the plug points towards 270° (9 o'clock) |
 | J3 | RING | DIN | GND | VCC | About 60°, above the USB-C; the plug points to the board edge (90° direction) |
 
-All three 2-pin sockets look the same. Pin 1 is the square pad, and "+" is printed next to it on each one.
+All three 2-pin sockets look the same. Pin 1 is the square pad, and "+" and "−" are printed beside the pins, outside the housing, so they stay visible once the sockets are fitted.
 
 **Plugging the CHARGE pigtail into BATTERY or XIAO BAT puts 5 V on the LiPo line**, so check the label every time. 
 

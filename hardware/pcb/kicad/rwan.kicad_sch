@@ -1,7 +1,7 @@
 (kicad_sch (version 20230121) (generator eeschema)
   (uuid "e68702e6-3e6c-5bdb-8165-4c39cd2927b5")
   (paper "A4")
-  (title_block (title "rwan carrier PCB") (date "2026-12-21") (rev "0.5.11") (company "rwan") (comment 1 "Turntable RPM meter, record-weight carrier for the XIAO nRF52840 Sense") (comment 2 "GPLv3"))
+  (title_block (title "rwan carrier PCB") (date "2026-12-21") (rev "0.5.12") (company "rwan") (comment 1 "Turntable RPM meter, record-weight carrier for the XIAO nRF52840 Sense") (comment 2 "GPLv3"))
   (lib_symbols
 (symbol "Connector_Generic:Conn_01x07" (pin_names (offset 1.016) hide) (in_bom yes) (on_board yes)
     (property "Reference" "J" (at 0 10.16 0)
@@ -1345,7 +1345,7 @@
 (text "LED ring connector" (at 189.23000000000002 31.75 0) (effects (font (size 2 2) bold) (justify left)) (uuid "5b57a839-b625-526e-81e8-0351f5fd1ab1"))
 (rectangle (start 187.96 93.98) (end 281.94 170.18) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "249da7b1-d8dd-5af1-8437-cc4caa21a009"))
 (text "Charge input, XIAO battery lead, mounting holes" (at 189.23000000000002 97.79 0) (effects (font (size 2 2) bold) (justify left)) (uuid "4c716135-91f1-5b9e-a217-ef1bac10fd11"))
-(text "rwan carrier PCB v0.5.11: 62 mm round, 2 layers. Wire slots 0/180 deg, support slots 130/310 deg, M3 holes at 30/158/255 deg." (at 15.24 175.26 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "3c987ba8-2f55-58ea-bbe3-cec17e0debf4"))
+(text "rwan carrier PCB v0.5.12: 62 mm round, 2 layers. Wire slots 0/180 deg, support slots 130/310 deg, M3 holes at 30/158/255 deg." (at 15.24 175.26 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "3c987ba8-2f55-58ea-bbe3-cec17e0debf4"))
 (text "Main power: BT1 -> Q3 -> VBAT. SW1 only switches Q3's gate (ON = gate to GND, OFF = gate to VBAT_IN via R6 10k). R4 1M holds Q3 off." (at 15.24 178.56 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "3bc99244-9894-5888-adac-4c65bb78deb2"))
 (text "  Q3's body diode stops the battery from powering anything while SW1 is off." (at 15.24 181.85999999999999 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "b33157ab-ad5c-5b91-8e8b-5a4d6e1cf678"))
 (text "Ring power: D0 (RING_EN) HIGH -> Q2 on -> R5 pulls Q1's gate down. C2 slows it to a ~10 ms ramp, limiting C1's inrush." (at 15.24 185.16 0) (effects (font (size 1.2 1.2)) (justify left)) (uuid "ceb22501-103e-5df1-ae91-387254146eba"))

@@ -12,7 +12,7 @@ R1 R3,2,100k 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini
 R4,1,1M 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),Q3 gate pull-up (1M keeps the standby drain at about 4 uA)
 R5 R6,2,10k 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),R5 = Q1 soft start (with C2); R6 = SW1 OFF clamp for Q3's gate
 R2,1,330R 1/4 W (small 0204 body),Axial 0204 lying flat (5.08 mm pitch); mini size, about 1.8 x 3.6 mm (standard 0207 does not fit),NeoPixel data
-C1,1,220uF 6.3-10V electrolytic,Radial 6.3 mm dia / 2.5 mm pitch,Ring bulk cap; pick a low one (<=7 mm) to stay under the ring
+C1,1,220uF 6.3-10V electrolytic,Radial 6.3 mm dia / 2.5 mm pitch,Ring bulk cap; pick a low-ESR type and a low one (<=7 mm) to stay under the ring
 C2,1,2.2uF ceramic X7R 25-50V (e.g. KEMET C320C225K3R5TA),Radial 2.5 mm pitch (body up to about 5 x 3.2 mm),Q1 soft start (gate to source); limits C1 inrush to about 0.65 A
 -,2,JST-PH 2-pin lead (pre-crimped),,One for the XIAO BAT pads and one for the USB-C pigtail (the battery already has one)
 -,1,USB-C power pigtail (2-wire),,Ideally with built-in 5.1k CC resistors (works with C-to-C chargers)
