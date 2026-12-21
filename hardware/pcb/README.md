@@ -1,4 +1,4 @@
-# rŵan carrier PCB, v0.5.12
+# rŵan carrier PCB, v0.5.13
 
 A round Ø62 mm, 2-layer, 1.6 mm FR4 board. The Seeed XIAO nRF52840 Sense plugs into two socket strips in the centre. The Adafruit 16-LED NeoPixel ring sits above it on supports, with at least 8 mm between the board and the underside of the ring.
 
@@ -21,7 +21,7 @@ The XIAO, the ring, the battery and the charge input each plug in with a JST-PH 
 - **XIAO and ring centred** on the board. The IMU sits 4.8 mm off-axis. The per-revolution mean removal cancels the constant offset this adds;
 - **Ring outline** is on the silkscreen (Ø31.75 / Ø44.45 mm). It has gaps where the support slots cut through. You can turn the ring on its supports until they land between its solder pads;
 - **Antenna end** (270°): no copper pour, tracks or vias. The 255° M3 hole is about 17 mm from the antenna. An unplated hole is fine there, but a metal screw slightly detunes it. If the BLE range looks short, try a nylon screw;
-- **The board is one piece.** Its two halves join through the centre under the XIAO, where it is about 29 mm wide. VBAT runs under the XIAO's USB end on the bottom layer, and along the top edge of J1 from Q3 to Q1. The SW1 gate line (PWR_G) runs between the socket pins on the top layer, and SW1's OFF line (VBAT_IN) runs between them on the bottom layer, to R6 next to XIAO BAT.
+- **The board is one piece.** Its two halves join through the centre under the XIAO, where it is about 29 mm wide. VBAT runs under the XIAO's USB end on the bottom layer, and along the top edge of J1 from Q3 to Q1. The SW1 gate line (PWR_G) runs between the socket pins on the top layer, and SW1's OFF line runs between them on the bottom layer, to R6 just left of R4.
 
 ## Connectors (JST-PH 2.0mm)
 
