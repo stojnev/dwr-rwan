@@ -1,4 +1,4 @@
-# rŵan carrier PCB, v0.5.8
+# rŵan carrier PCB, v0.5.9
 
 A round Ø62 mm, 2-layer, 1.6 mm FR4 board. The Seeed XIAO nRF52840 Sense plugs into two socket strips in the centre. The Adafruit 16-LED NeoPixel ring sits above it on supports, with at least 8 mm between the board and the underside of the ring.
 
@@ -60,8 +60,8 @@ All three 2-pin sockets look the same. Pin 1 is the square pad, and "+" is print
 - **Charging needs SW1 on**, because Q3 then connects the battery. With SW1 off, Q3's internal diode still lets the XIAO's charger top the battery up slowly to about 3.5 V, but it does not charge it fully. The battery never powers anything while SW1 is off;
 - **Keep D1 fitted** if the pigtail and the XIAO's own USB-C may ever be plugged in at the same time. Without it, the two 5 V sources are tied directly together;
 - **The pigtail:** a 2-wire USB-C pigtail only gets 5 V from a USB-C-to-C charger if it has the 5.1 kΩ CC resistors built in. Otherwise it only works with a USB-A-to-C cable;
-- **Ring switch:** Q1 AO3401A (P-MOSFET, high side, SOT-23) with an R1 100k gate pull-up. Q2 2N7002 (SOT-23) pulls Q1's gate low when D0 is HIGH. R3 100k holds D0 low during boot and sleep. C1 220 µF sits just below the USB-C, at 107°, r = 26.5 mm;
-- **Main power switch:** Q3 AO3401A (P-MOSFET, SOT-23) between BATTERY + and VBAT, with an R4 100k gate pull-up. SW1 ON pulls the gate to GND.
+- **Ring switch:** Q1 AO3401A (P-MOSFET, high side, SOT-23) with an R1 100k gate pull-up. Q2 2N7002 (SOT-23) pulls Q1's gate low through R5 10k when D0 is HIGH. C2 1 µF slows Q1's turn-on to about 10 ms, so C1's inrush stays well under 1 A; R1 turns the ring off in about 100 ms. R3 100k holds D0 low during boot and sleep. C1 220 µF sits just below the USB-C, at 107°, r = 26.5 mm;
+- **Main power switch:** Q3 AO3401A (P-MOSFET, SOT-23) between BATTERY + and VBAT, with an R4 1M gate pull-up (about 4 µA while SW1 is on). SW1 ON pulls the gate to GND.
 
 ## Check
 
