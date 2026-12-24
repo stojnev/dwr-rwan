@@ -1,4 +1,4 @@
-# rŵan carrier PCB, v0.5.14
+# rŵan carrier PCB, v0.5.15
 
 A round Ø62 mm, 2-layer, 1.6 mm FR4 board. The Seeed XIAO nRF52840 Sense plugs into two socket strips in the centre. The Adafruit 16-LED NeoPixel ring sits above it on supports, with at least 8 mm between the board and the underside of the ring.
 
@@ -11,8 +11,8 @@ The XIAO, the ring, the battery and the charge input each plug in with a JST-PH 
 | `kicad/rwan.kicad_pro/.kicad_sch/.kicad_pcb` | KiCad project (saved in KiCad 7 format; KiCad 8/9 open and upgrade it) |
 | `rwan-pcb-gerbers.zip` | Gerbers + Excellon drills (PTH and NPTH), ready for JLCPCB |
 | `rwan-schematic.pdf` | Schematic |
-| `BOM.csv` | Parts list (resistors, C2, D1 and the MOSFETs are SMD; C1, the connectors, SW1 and the XIAO sockets are through-hole) |
-| `jlcpcb/` | JLCPCB assembly files: BOM with LCSC part numbers, and the placement (CPL) file. Every part is fitted, including SW1 and the XIAO sockets. Check the SOT-23, D1 and SW1 rotations in JLCPCB's preview before ordering |
+| `BOM.csv` | Parts list (resistors, C1, C2, D1 and the MOSFETs are SMD; the connectors, SW1 and the XIAO sockets are through-hole) |
+| `jlcpcb/` | JLCPCB assembly files: BOM with LCSC part numbers, and the placement (CPL) file. Every part is fitted, including SW1 and the XIAO sockets. Check the SOT-23, D1, C1 and SW1 rotations in JLCPCB's preview before ordering |
 | `rwan-pcb-model.step` | 3D STEP model of the board with all parts mounted (KiCad library models, an approximate SW1, and Seeed's XIAO model; the LED ring is not included) |
 | `kicad/3d/` | 3D models used by the board file through `${KIPRJMOD}`: the approximate SW1, and Seeed's XIAO nRF52840 STEP (shown on J1, its underside 5.5 mm above the board: about 3.0 mm of low-profile socket plus 2.5 mm of male-header spacer). The socket strips are drawn squashed to about 3 mm tall to match low-profile strips. |
 
